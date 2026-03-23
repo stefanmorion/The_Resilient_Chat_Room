@@ -1,0 +1,1 @@
+This is a file only for git to know that there is this folder. In this folder will be BEAM files of the project when you use Emakefile.
